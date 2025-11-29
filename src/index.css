@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-weather-blue: #E3F2FD;
+    --color-weather-yellow: #FFD700;
+  }
+}
+
+body {
+  background-color: var(--color-weather-blue);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
